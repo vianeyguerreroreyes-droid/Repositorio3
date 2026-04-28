@@ -23,6 +23,7 @@
     "\n",
     "print(\"Suma:\", resultado1)\n",
     "print(\"Multiplicación:\", resultado2)"
+    "print("hola")"
    ]
   },
   {
